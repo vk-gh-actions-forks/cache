@@ -63,7 +63,7 @@ jobs:
 
       - name: Create release app token
         id: release-app-token
-        uses: actions/create-github-app-token@v3.1.1
+        uses: actions/create-github-app-token@v3.4.0
         with:
           app-id: ${{ secrets.RELEASE_APP_ID }}
           private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
@@ -196,7 +196,7 @@ jobs:
             SHA256SUMS.asc
 
       - name: Attest release artifacts
-        uses: actions/attest@v4.1.0
+        uses: actions/attest@v4.2.2
         with:
           subject-checksums: SHA256SUMS
 
